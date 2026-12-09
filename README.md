@@ -4,16 +4,11 @@
   <br>
   <h1>Playtime</h1>
   <p>An iOS App/Game launcher that tries to be good</p>
-
+</div>
 <p align="center">
   <a href="https://discord.gg/vNztr2a9Dt">
     <img src="https://img.shields.io/badge/Discord-Join%20Server-7289DA.svg" alt="Discord">
 	</a>
-</p>
-
-<p align="center">
-  <a href="#features">features</a> •
-  <a href="#credits">credits</a>
 </p>
 
 
@@ -23,7 +18,6 @@
     <img src="https://github.com/CelloSerenity/altdirect/blob/main/assets/png/Download_White.png?raw=true" alt="Download .ipa" width="200">
   </a>
 </p>
-
 
 ### Roadmap
 - Controller support
