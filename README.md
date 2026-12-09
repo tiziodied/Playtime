@@ -27,7 +27,7 @@
 
 ### Credits
 - fil (me!)
-- roooot.dev, helped me with 
+- <a href="https://github.com/rooootdev/">roooot.dev</a>, bundle ID helper
 
 <br> 
-<div align="center">made with love by fil </div>
+<div align="center">made with love by fil <3 </div>
