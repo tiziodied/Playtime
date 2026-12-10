@@ -30,8 +30,8 @@ jobs:
         run: |
           set -euo pipefail
           xcodebuild \
-            -project playtime.xcodeproj \
-            -scheme playtime \
+            -project Playtime.xcodeproj \
+            -scheme Playtime \
             -configuration Release \
             -sdk iphoneos \
             -destination 'generic/platform=iOS' \
