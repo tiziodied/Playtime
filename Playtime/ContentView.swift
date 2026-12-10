@@ -25,10 +25,10 @@ struct ContentView: View {
     }
     // i gen have ZERO clue if half of these are necessary im too scared to delete them
     @AppStorage("bundleID") private var bundleID: String = ""
-    @State private var showingBundlePrompt = false
     @AppStorage("urlOpen") private var URLOpen: String = ""
     @AppStorage("inputMethod") private var selectedInput: InputMethod = .url
     @AppStorage("shortcuts") private var shortcutsData: Data = Data()
+    @State private var showingBundlePrompt = false
     @State private var shortcutName = ""
     @State private var renamingShortcut: Shortcut?
     @State private var renameText = ""
@@ -64,7 +64,7 @@ struct ContentView: View {
                                 .frame(height: 100)
                                 .overlay {
                                     VStack(spacing: 6) {
-                                        Image(systemName: shortcut.method == .url ? "link" : "app")
+                                        Image(systemName: shortcut.method == .url ? "link" : "app.grid")
                                         Text(shortcut.displayName)
                                             .font(.system(.caption, design: .monospaced))
                                             .lineLimit(2)
@@ -151,8 +151,6 @@ struct ContentView: View {
                     shortcuts = updated
                 }
             }
-        } message: {
-            Text("Leave empty to show the URL or bundle ID.")
         }
     }
 
