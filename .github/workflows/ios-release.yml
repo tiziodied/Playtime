@@ -30,8 +30,8 @@ jobs:
         run: |
           set -euo pipefail
           xcodebuild \
-            -project mond.xcodeproj \
-            -scheme mond \
+            -project playtime.xcodeproj \
+            -scheme playtime \
             -configuration Release \
             -sdk iphoneos \
             -destination 'generic/platform=iOS' \
@@ -39,13 +39,13 @@ jobs:
             CODE_SIGNING_ALLOWED=NO \
             build | xcpretty
 
-          rm -rf Payload mond.ipa
+          rm -rf Payload playtime.ipa
           mkdir -p Payload
 
           APP_PATH="$(find build/Build/Products/Release-iphoneos -maxdepth 1 -name '*.app' -print -quit)"
           cp -R "$APP_PATH" Payload/
 
-          ditto -c -k --keepParent Payload mond.ipa
+          ditto -c -k --keepParent Payload playtime.ipa
           rm -rf Payload
 
       - name: release
