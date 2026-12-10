@@ -30,8 +30,8 @@ jobs:
         run: |
           set -euo pipefail
           xcodebuild \
-            -project playtime.xcodeproj \
-            -scheme playtime \
+            -project Playtime.xcodeproj \
+            -scheme Playtime \
             -configuration Release \
             -sdk iphoneos \
             -destination 'generic/platform=iOS' \
@@ -60,7 +60,7 @@ jobs:
 
           NOTES="$(git log -5 --pretty=format:'- %h %s')"
 
-          gh release create development mond.ipa \
+          gh release create development playtime.ipa \
             --target "${GITHUB_SHA}" \
             --title "Development" \
             --prerelease \
