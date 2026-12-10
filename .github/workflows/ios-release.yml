@@ -60,7 +60,7 @@ jobs:
 
           NOTES="$(git log -5 --pretty=format:'- %h %s')"
 
-          gh release create development mond.ipa \
+          gh release create development playtime.ipa \
             --target "${GITHUB_SHA}" \
             --title "Development" \
             --prerelease \
